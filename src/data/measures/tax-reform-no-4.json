@@ -133,12 +133,20 @@
       "title": "Tax reforms to support innovation and investment",
       "publisher": "Treasurer",
       "tier": 2,
-      "accessed": "2026-11-30"
+      "accessed": "2026-12-02"
+    },
+    {
+      "url": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/exposure-draft-legislation-support-tax-reform",
+      "title": "Exposure draft legislation to support tax reform",
+      "publisher": "Treasurer",
+      "tier": 2,
+      "accessed": "2026-12-02"
     }
   ],
   "caveats": [
     "The Department of Industry, Science and Resources is still finalising safe-harbour rules for the innovation tests.",
-    "The Senate may still amend the bill."
+    "The Senate may still amend the bill.",
+    "On 30 November 2026 the Treasurer released exposure draft legislation and draft safe-harbour conditions for the Innovative Business CGT Concession. Consultation is open until 8 January 2027. The release says the \"major planks\" of the reforms have passed Parliament but does not name the bills or give a vote date, so this page still shows the bill as before the Senate until an official release confirms it."
   ],
-  "lastVerified": "2026-11-30"
+  "lastVerified": "2026-12-02"
 }
