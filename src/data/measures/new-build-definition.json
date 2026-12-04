@@ -2,8 +2,8 @@
   "id": "new-build-definition",
   "title": "Legal test for what counts as a new build",
   "shortTitle": "What counts as a new build",
-  "headline": "Proposed: a home is a new build if built on empty land, added to land, converted from non-residential use, or bought within 24 months of its first occupancy certificate.",
-  "summary": "Negative gearing is still allowed on new builds, but the current law leaves the definition to a ministerial instrument that has not been made. The Tax Reform No. 3 Bill would write four tests into the law. It passed the House on 29 October 2026 and is before the Senate.",
+  "headline": "Law: the Tax Reform No. 3 Act is on the Federal Register. Check its text for the new build tests, which the bill set at 24 months from first occupancy certificate.",
+  "summary": "Negative gearing is still allowed on new builds. The Tax Reform No. 3 Bill would write the definition into the law, with four tests. The Treasury Laws Amendment (Tax Reform No. 3) Act 2026 was made on 2 December 2026, with a Schedule 5 on negative gearing.",
   "category": "negative-gearing",
   "jurisdiction": "federal",
   "personas": [
@@ -35,6 +35,12 @@
       "date": "2026-10-29",
       "stage": "passed-house",
       "sourceUrl": "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7554"
+    },
+    {
+      "date": "2026-12-02",
+      "stage": "royal-assent",
+      "note": "Act No. 112 of 2026 appears on the Federal Register of Legislation",
+      "sourceUrl": "https://www.legislation.gov.au/C2026A00112/asmade/text"
     }
   ],
   "bigStat": {
@@ -88,10 +94,25 @@
       "publisher": "Budget 2026-27, Australian Government",
       "tier": 1,
       "accessed": "2026-11-20"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2026A00112/asmade/text",
+      "title": "Treasury Laws Amendment (Tax Reform No. 3) Act 2026",
+      "publisher": "Federal Register of Legislation",
+      "tier": 1,
+      "accessed": "2026-12-05"
+    },
+    {
+      "url": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/exposure-draft-legislation-support-tax-reform",
+      "title": "Exposure draft legislation to support tax reform",
+      "publisher": "Treasurer",
+      "tier": 2,
+      "accessed": "2026-12-05"
     }
   ],
   "caveats": [
-    "The May Budget explainer described a 12-month window and excluded one-for-one knock-down rebuilds. The bill uses 24 months and treats some demolitions differently, so check the final law once passed."
+    "The May Budget explainer described a 12-month window and excluded one-for-one knock-down rebuilds. The bill uses 24 months and treats some demolitions differently, so check the final law once passed.",
+    "This run could not read the Act's full text, so the final new build tests are not yet confirmed against the bill. Check the Act before relying on the 24-month figure."
   ],
-  "lastVerified": "2026-11-26"
+  "lastVerified": "2026-12-05"
 }
