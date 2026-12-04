@@ -18,5 +18,19 @@
     "kind": "material",
     "summary": "The Treasurer said on 25 November 2026 that a Government amendment will adjust the testamentary trust exemption so people with existing wills need not redraft them. The bill is still before the Senate.",
     "sourceUrl": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/government-another-step-closer-delivering-trusts-reform"
+  },
+  {
+    "date": "2026-12-05",
+    "measureId": "trust-minimum-tax",
+    "kind": "material",
+    "summary": "The Tax Reform No. 3 Act and the discretionary trusts minimum tax Act (Acts No. 112 and 113 of 2026) are now on the Federal Register, made 2 December 2026.",
+    "sourceUrl": "https://www.legislation.gov.au/C2026A00112/asmade/text"
+  },
+  {
+    "date": "2026-12-05",
+    "measureId": "new-build-definition",
+    "kind": "material",
+    "summary": "The Tax Reform No. 3 Act, which includes a Schedule 5 on negative gearing, is now on the Federal Register; the final new build tests are not yet confirmed.",
+    "sourceUrl": "https://www.legislation.gov.au/C2026A00112/asmade/text"
   }
 ]
