@@ -2,8 +2,8 @@
   "id": "new-build-definition",
   "title": "Legal test for what counts as a new build",
   "shortTitle": "What counts as a new build",
-  "headline": "Proposed: a home is a new build if built on empty land, added to land, converted from non-residential use, or bought within 24 months of its first occupancy certificate.",
-  "summary": "Negative gearing is still allowed on new builds, but the current law leaves the definition to a ministerial instrument that has not been made. The Tax Reform No. 3 Bill would write four tests into the law. It passed the House on 29 October 2026 and is before the Senate.",
+  "headline": "Law: the Tax Reform No. 3 Act 2026 sets the legal test for a new build for negative gearing. Check the Act for the final tests.",
+  "summary": "Negative gearing is still allowed on new builds, but earlier law left the definition to a ministerial instrument that had not been made. The Tax Reform No. 3 Act 2026 was made on 2 December 2026 and includes a Schedule 5 on negative gearing. The tests below are from the bill as introduced.",
   "category": "negative-gearing",
   "jurisdiction": "federal",
   "personas": [
@@ -35,6 +35,12 @@
       "date": "2026-10-29",
       "stage": "passed-house",
       "sourceUrl": "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7554"
+    },
+    {
+      "date": "2026-12-02",
+      "stage": "royal-assent",
+      "note": "Tax Reform No. 3 Act 2026 (No. 112), Schedule 5 (Negative gearing)",
+      "sourceUrl": "https://www.legislation.gov.au/C2026A00112/asmade/text"
     }
   ],
   "bigStat": {
@@ -88,10 +94,18 @@
       "publisher": "Budget 2026-27, Australian Government",
       "tier": 1,
       "accessed": "2026-11-20"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2026A00112/asmade/text",
+      "title": "Treasury Laws Amendment (Tax Reform No. 3) Act 2026",
+      "publisher": "Federal Register of Legislation",
+      "tier": 1,
+      "accessed": "2026-12-06"
     }
   ],
   "caveats": [
-    "The May Budget explainer described a 12-month window and excluded one-for-one knock-down rebuilds. The bill uses 24 months and treats some demolitions differently, so check the final law once passed."
+    "The May Budget explainer described a 12-month window and excluded one-for-one knock-down rebuilds. The bill uses 24 months and treats some demolitions differently, so check the final law once passed.",
+    "The Act is on the Federal Register of Legislation. This update read only its table of contents, so the four tests and the 24-month window are as in the bill and may have changed in the Senate."
   ],
-  "lastVerified": "2026-11-26"
+  "lastVerified": "2026-12-06"
 }
