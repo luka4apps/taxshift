@@ -135,6 +135,13 @@
   ],
   "sources": [
     {
+      "url": "https://www.legislation.gov.au/C2026A00112/asmade/text",
+      "title": "Treasury Laws Amendment (Tax Reform No. 3) Act 2026",
+      "publisher": "Federal Register of Legislation",
+      "tier": 1,
+      "accessed": "2026-12-09"
+    },
+    {
       "url": "https://budget.gov.au/content/factsheets/download/tax-explainers-negative-gearing-capital-gains-tax.pdf",
       "title": "Tax explainer: negative gearing and capital gains tax",
       "publisher": "Budget 2026-27, Australian Government",
@@ -227,8 +234,8 @@
     }
   ],
   "caveats": [
-    "What counts as a new build is not settled in law. The Act leaves it to a ministerial instrument, and none was found as at 20 November 2026. The Tax Reform No. 3 Bill would set a 24-month test; it passed the House on 29 October 2026 and is before the Senate.",
+    "The Tax Reform No. 3 Act 2026 received royal assent on 2 December 2026 (Schedule 5 is titled 'Negative gearing'). It is expected to set the new build definition, but its text could not be read automatically, so the final tests are unconfirmed. Before it, the Act left the definition to a ministerial instrument, and none was found as at 20 November 2026.",
     "There is no official guidance yet on inheritance by someone other than a spouse or co-owner, or on refinancing and renovating a grandfathered property."
   ],
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-09"
 }
