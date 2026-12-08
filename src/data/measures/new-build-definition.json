@@ -2,8 +2,8 @@
   "id": "new-build-definition",
   "title": "Legal test for what counts as a new build",
   "shortTitle": "What counts as a new build",
-  "headline": "Proposed: a home is a new build if built on empty land, added to land, converted from non-residential use, or bought within 24 months of its first occupancy certificate.",
-  "summary": "Negative gearing is still allowed on new builds, but the current law leaves the definition to a ministerial instrument that has not been made. The Tax Reform No. 3 Bill would write four tests into the law. It passed the House on 29 October 2026 and is before the Senate.",
+  "headline": "Now an Act (2 December 2026). As introduced: new if built on empty land, added to land, converted, or bought within 24 months of occupancy.",
+  "summary": "Negative gearing is still allowed on new builds. The Tax Reform No. 3 Bill proposed four tests for what counts as new. The bill became the Treasury Laws Amendment (Tax Reform No. 3) Act 2026 on 2 December 2026; its Schedule 5 is titled 'Negative gearing'. This page has not yet confirmed the final wording of the tests in the Act.",
   "category": "negative-gearing",
   "jurisdiction": "federal",
   "personas": [
@@ -35,6 +35,12 @@
       "date": "2026-10-29",
       "stage": "passed-house",
       "sourceUrl": "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7554"
+    },
+    {
+      "date": "2026-12-02",
+      "stage": "royal-assent",
+      "note": "Tax Reform No. 3 Act 2026 (No. 112) on the Federal Register; final wording of the tests not yet checked",
+      "sourceUrl": "https://www.legislation.gov.au/C2026A00112/asmade/text"
     }
   ],
   "bigStat": {
@@ -49,7 +55,7 @@
     "The current Act lets the Minister decide by legislative instrument what a new residential dwelling is. None had been made as at 20 November 2026."
   ],
   "after": [
-    "If passed, a home is new if it is built on land with no dwelling, is an extra dwelling added to land, is converted from a non-residential building, or is bought within 24 months of its first certificate of occupancy where it was new for the seller.",
+    "As introduced, a home is new if it is built on land with no dwelling, is an extra dwelling added to land, is converted from a non-residential building, or is bought within 24 months of its first certificate of occupancy where it was new for the seller. Check the Act for the final wording.",
     "The first certificate of occupancy must be issued at or after 7:30pm AEST 12 May 2026.",
     "Specialist disability accommodation, community and public housing, active build-to-rent, and retirement villages and aged care would also be exempt from the negative gearing limit."
   ],
@@ -61,6 +67,13 @@
   ],
   "positions": [],
   "sources": [
+    {
+      "url": "https://www.legislation.gov.au/C2026A00112/asmade/text",
+      "title": "Treasury Laws Amendment (Tax Reform No. 3) Act 2026",
+      "publisher": "Federal Register of Legislation",
+      "tier": 1,
+      "accessed": "2026-12-09"
+    },
     {
       "url": "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7554",
       "title": "Treasury Laws Amendment (Tax Reform No. 3) Bill 2026: bill homepage",
@@ -91,7 +104,8 @@
     }
   ],
   "caveats": [
-    "The May Budget explainer described a 12-month window and excluded one-for-one knock-down rebuilds. The bill uses 24 months and treats some demolitions differently, so check the final law once passed."
+    "The May Budget explainer described a 12-month window and excluded one-for-one knock-down rebuilds. The bill uses 24 months and treats some demolitions differently, so check the final law once passed.",
+    "The Act became law on 2 December 2026, but its text could not be read automatically. The tests above are from the bill as introduced; the Senate may have amended them. Check Schedule 5 of the Act."
   ],
-  "lastVerified": "2026-11-26"
+  "lastVerified": "2026-12-09"
 }
