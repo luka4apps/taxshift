@@ -47,6 +47,12 @@
       "stage": "royal-assent",
       "note": "Amending Act No. 71 of 2026: grandfathering kept on a spouse's or co-owner's death and on relationship breakdown",
       "sourceUrl": "https://www.legislation.gov.au/C2026A00071/asmade/text"
+    },
+    {
+      "date": "2026-12-02",
+      "stage": "royal-assent",
+      "note": "Treasury Laws Amendment (Tax Reform No. 3) Act 2026, No. 112, Schedule 5: negative gearing",
+      "sourceUrl": "https://www.legislation.gov.au/C2026A00112/asmade/text"
     }
   ],
   "bigStat": {
@@ -224,11 +230,26 @@
       "publisher": "Dr Sophie Scamps MP",
       "tier": 2,
       "accessed": "2026-11-20"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2026A00112/asmade/text",
+      "title": "Treasury Laws Amendment (Tax Reform No. 3) Act 2026 (No. 112, 2026)",
+      "publisher": "Federal Register of Legislation",
+      "tier": 1,
+      "accessed": "2026-12-12"
+    },
+    {
+      "url": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/exposure-draft-legislation-support-tax-reform",
+      "title": "Exposure draft legislation to support tax reform",
+      "publisher": "Treasurer",
+      "tier": 2,
+      "accessed": "2026-12-12"
     }
   ],
   "caveats": [
-    "What counts as a new build is not settled in law. The Act leaves it to a ministerial instrument, and none was found as at 20 November 2026. The Tax Reform No. 3 Bill would set a 24-month test; it passed the House on 29 October 2026 and is before the Senate.",
-    "There is no official guidance yet on inheritance by someone other than a spouse or co-owner, or on refinancing and renovating a grandfathered property."
+    "The Tax Reform No. 3 Act received royal assent on 2 December 2026 and has a Schedule 5 on negative gearing. The bill set a 24-month new-build test. This run could not read the Act's text, so check the Act for the final definition.",
+    "There is no official guidance yet on inheritance by someone other than a spouse or co-owner, or on refinancing and renovating a grandfathered property.",
+    "On 30 November 2026 the Treasurer released exposure draft legislation with further detail on the trust minimum tax, negative gearing and CGT reforms. Consultation closes 8 January 2027, so more changes are still to come."
   ],
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-12"
 }
