@@ -74,12 +74,13 @@
     { "url": "https://www.liberal.org.au/our-plan/tax", "title": "Our plan for lower taxes", "publisher": "Liberal Party of Australia", "tier": 2, "accessed": "2026-11-20" },
     { "url": "https://greens.org.au/news/media-release/greens-will-support-amended-tax-package-pass-parliament-close-loophole-self", "title": "Greens will support amended tax package", "publisher": "Australian Greens", "tier": 2, "accessed": "2026-11-20" },
     { "url": "https://thenightly.com.au/politics/pauline-hanson-announces-one-nation-negative-gearing-cgt-plan-says-labor-taking-investment-opportunity-away-c-22344013", "title": "Pauline Hanson announces One Nation negative gearing and CGT plan", "publisher": "The Nightly", "tier": 3, "accessed": "2026-11-20" },
-    { "url": "https://www.theadviser.com.au/borrower/49240-greens-weigh-cgt-roadblock-as-chalmers-rejects-rival-plan", "title": "Greens weigh CGT roadblock as Chalmers rejects rival plan", "publisher": "The Adviser", "tier": 3, "accessed": "2026-11-20" }
+    { "url": "https://www.theadviser.com.au/borrower/49240-greens-weigh-cgt-roadblock-as-chalmers-rejects-rival-plan", "title": "Greens weigh CGT roadblock as Chalmers rejects rival plan", "publisher": "The Adviser", "tier": 3, "accessed": "2026-11-20" },
+    { "url": "https://www.legislation.gov.au/C2026A00112/asmade/text", "title": "Treasury Laws Amendment (Tax Reform No. 3) Act 2026 (No. 112, 2026)", "publisher": "Federal Register of Legislation", "tier": 1, "accessed": "2026-12-13" }
   ],
   "caveats": [
     "The optional apportioning method is still a draft, and may only cover real property and assets without a quoted market price.",
-    "Exemptions from the minimum tax for testamentary trusts, deceased estates and special disability trusts are in the Tax Reform No. 3 Bill, which is not law yet.",
-    "Some edge cases, such as part-year residents and managed funds or ETFs that are attribution trusts, depend on bills still before Parliament."
+    "Exemptions from the minimum tax for testamentary trusts, deceased estates and special disability trusts are in the Tax Reform No. 3 Act, which received royal assent on 2 December 2026.",
+    "Some edge cases, such as part-year residents and managed funds or ETFs that are attribution trusts, are dealt with in later laws and ATO guidance; check the Act and ATO pages for your case."
   ],
-  "lastVerified": "2026-11-20"
+  "lastVerified": "2026-12-13"
 }
