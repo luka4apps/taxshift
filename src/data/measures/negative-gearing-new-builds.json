@@ -224,10 +224,17 @@
       "publisher": "Dr Sophie Scamps MP",
       "tier": 2,
       "accessed": "2026-11-20"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2026A00112/asmade/text",
+      "title": "Treasury Laws Amendment (Tax Reform No. 3) Act 2026",
+      "publisher": "Federal Register of Legislation",
+      "tier": 1,
+      "accessed": "2026-12-21"
     }
   ],
   "caveats": [
-    "What counts as a new build is not settled in law. The Act leaves it to a ministerial instrument, and none was found as at 20 November 2026. The Tax Reform No. 3 Bill would set a 24-month test; it passed the House on 29 October 2026 and is before the Senate.",
+    "What counts as a new build was left to a ministerial instrument, and none was found as at 20 November 2026. The Tax Reform No. 3 Act 2026 (Schedule 5, negative gearing) received royal assent on 2 December 2026 per the Federal Register; Taxshift has not yet read it to confirm the new build tests.",
     "There is no official guidance yet on inheritance by someone other than a spouse or co-owner, or on refinancing and renovating a grandfathered property."
   ],
   "lastVerified": "2026-11-21"
