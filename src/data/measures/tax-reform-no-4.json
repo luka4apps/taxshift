@@ -73,7 +73,7 @@
       "deadline": "2027-03-31"
     },
     {
-      "text": "Watch the Senate vote: the bill needs the Greens or crossbench and is being debated alongside the trusts bill."
+      "text": "Watch the Senate vote: the bill needs the Greens or crossbench."
     }
   ],
   "positions": [
@@ -134,11 +134,19 @@
       "publisher": "Treasurer",
       "tier": 2,
       "accessed": "2026-11-30"
+    },
+    {
+      "url": "https://budget.gov.au/content/myefo/download/08_App_A.pdf",
+      "title": "MYEFO 2026-27, Appendix A: Policy decisions taken since the Budget",
+      "publisher": "Australian Government",
+      "tier": 1,
+      "accessed": "2026-12-22"
     }
   ],
   "caveats": [
     "The Department of Industry, Science and Resources is still finalising safe-harbour rules for the innovation tests.",
-    "The Senate may still amend the bill."
+    "The Senate may still amend the bill.",
+    "As at 22 December 2026 no Act with this name was on the Federal Register of Legislation, and the Budget update of 11 December 2026 still refers to it as a bill."
   ],
-  "lastVerified": "2026-11-30"
+  "lastVerified": "2026-12-22"
 }

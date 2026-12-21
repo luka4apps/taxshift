@@ -170,11 +170,18 @@
       "publisher": "The Adviser",
       "tier": 3,
       "accessed": "2026-11-20"
+    },
+    {
+      "url": "https://budget.gov.au/content/myefo/download/08_App_A.pdf",
+      "title": "MYEFO 2026-27, Appendix A: Policy decisions taken since the Budget",
+      "publisher": "Australian Government",
+      "tier": 1,
+      "accessed": "2026-12-22"
     }
   ],
   "caveats": [
     "Commentary often calls this a ban. The ATO says LRBAs are not banned: the restriction covers any real property that is not business real property, not only homes.",
     "It is not settled whether options, expressions of interest or conditional contracts made before 10 August 2026 are protected. The ATO only addresses binding contracts; final rulings are pending."
   ],
-  "lastVerified": "2026-11-20"
+  "lastVerified": "2026-12-22"
 }
