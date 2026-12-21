@@ -47,6 +47,12 @@
       "stage": "royal-assent",
       "note": "Amending Act No. 71 of 2026: grandfathering kept on a spouse's or co-owner's death and on relationship breakdown",
       "sourceUrl": "https://www.legislation.gov.au/C2026A00071/asmade/text"
+    },
+    {
+      "date": "2026-12-02",
+      "stage": "royal-assent",
+      "note": "Tax Reform No. 3 Act 2026, Schedule 5, writes the new residential dwelling definition into law",
+      "sourceUrl": "https://www.legislation.gov.au/C2026A00112/asmade/text"
     }
   ],
   "bigStat": {
@@ -67,7 +73,7 @@
   ],
   "exemptions": [
     "Property you contracted to buy before 7:30pm AEST 12 May 2026, until sold. The contract date counts, not settlement.",
-    "New residential dwellings. The exact definition is still pending (see caveats).",
+    "New residential dwellings, as now defined in section 960-590 of the Income Tax Assessment Act 1997 (see the new build measure).",
     "Widely held unit trusts and complying super funds, including SMSFs.",
     "Commercial property, shares and other assets.",
     "From 2027-28, a surviving spouse or co-owner, or a former partner after relationship breakdown, keeps the grandfathered status."
@@ -224,11 +230,32 @@
       "publisher": "Dr Sophie Scamps MP",
       "tier": 2,
       "accessed": "2026-11-20"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2026A00112/asmade/text",
+      "title": "Treasury Laws Amendment (Tax Reform No. 3) Act 2026 (No. 112, 2026)",
+      "publisher": "Federal Register of Legislation",
+      "tier": 1,
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://budget.gov.au/content/myefo/download/08_App_A.pdf",
+      "title": "MYEFO 2026-27, Appendix A: Policy decisions taken since the Budget",
+      "publisher": "Australian Government",
+      "tier": 1,
+      "accessed": "2026-12-22"
+    },
+    {
+      "url": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/exposure-draft-legislation-support-tax-reform",
+      "title": "Exposure draft legislation to support tax reform",
+      "publisher": "Treasurer",
+      "tier": 2,
+      "accessed": "2026-12-22"
     }
   ],
   "caveats": [
-    "What counts as a new build is not settled in law. The Act leaves it to a ministerial instrument, and none was found as at 20 November 2026. The Tax Reform No. 3 Bill would set a 24-month test; it passed the House on 29 October 2026 and is before the Senate.",
+    "The Tax Reform No. 3 Act, assented to on 2 December 2026, writes the new build definition into law, with a 24-month test. The Treasurer released further draft legislation on 30 November 2026 on how the reforms interact with other provisions; it is not law.",
     "There is no official guidance yet on inheritance by someone other than a spouse or co-owner, or on refinancing and renovating a grandfathered property."
   ],
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-22"
 }
