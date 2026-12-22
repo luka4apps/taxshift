@@ -47,6 +47,12 @@
       "stage": "royal-assent",
       "note": "Amending Act No. 71 of 2026: grandfathering kept on a spouse's or co-owner's death and on relationship breakdown",
       "sourceUrl": "https://www.legislation.gov.au/C2026A00071/asmade/text"
+    },
+    {
+      "date": "2026-12-02",
+      "stage": "royal-assent",
+      "note": "Treasury Laws Amendment (Tax Reform No. 3) Act 2026, Schedule 5: legal test for a new residential dwelling",
+      "sourceUrl": "https://www.legislation.gov.au/C2026A00112/asmade/text"
     }
   ],
   "bigStat": {
@@ -142,6 +148,13 @@
       "accessed": "2026-11-20"
     },
     {
+      "url": "https://www.legislation.gov.au/C2026A00112/asmade/text",
+      "title": "Treasury Laws Amendment (Tax Reform No. 3) Act 2026 (No. 112, 2026)",
+      "publisher": "Federal Register of Legislation",
+      "tier": 1,
+      "accessed": "2026-12-23"
+    },
+    {
       "url": "https://www.legislation.gov.au/C2026A00049/asmade/text",
       "title": "Treasury Laws Amendment (Tax Reform No. 1) Act 2026",
       "publisher": "Federal Register of Legislation",
@@ -227,8 +240,8 @@
     }
   ],
   "caveats": [
-    "What counts as a new build is not settled in law. The Act leaves it to a ministerial instrument, and none was found as at 20 November 2026. The Tax Reform No. 3 Bill would set a 24-month test; it passed the House on 29 October 2026 and is before the Senate.",
+    "What counts as a new build is now set in law. The Tax Reform No. 3 Act (royal assent 2 December 2026) sets four tests, including a 24-month window after the first certificate of occupancy, for the 2027-28 income year onwards.",
     "There is no official guidance yet on inheritance by someone other than a spouse or co-owner, or on refinancing and renovating a grandfathered property."
   ],
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-23"
 }
