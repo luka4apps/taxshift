@@ -115,6 +115,13 @@
   ],
   "sources": [
     {
+      "url": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/exposure-draft-legislation-support-tax-reform",
+      "title": "Exposure draft legislation to support tax reform",
+      "publisher": "Treasurer",
+      "tier": 2,
+      "accessed": "2026-12-27"
+    },
+    {
       "url": "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7566",
       "title": "Treasury Laws Amendment (Tax Reform No. 4) Bill 2026: bill homepage",
       "publisher": "Parliament of Australia",
@@ -138,7 +145,8 @@
   ],
   "caveats": [
     "The Department of Industry, Science and Resources is still finalising safe-harbour rules for the innovation tests.",
-    "The Senate may still amend the bill."
+    "The Senate may still amend the bill.",
+    "As at 27 December 2026 no Tax Reform No. 4 Act was on the Federal Register of Legislation. The 30 November 2026 Treasurer release says draft legislation on further start-up concession details is open for comment until 8 January 2027."
   ],
-  "lastVerified": "2026-11-30"
+  "lastVerified": "2026-12-27"
 }
