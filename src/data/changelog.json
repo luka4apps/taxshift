@@ -18,5 +18,19 @@
     "kind": "material",
     "summary": "The Treasurer said on 25 November 2026 that a Government amendment will adjust the testamentary trust exemption so people with existing wills need not redraft them. The bill is still before the Senate.",
     "sourceUrl": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/government-another-step-closer-delivering-trusts-reform"
+  },
+  {
+    "date": "2026-12-28",
+    "measureId": "trust-minimum-tax",
+    "kind": "material",
+    "summary": "The Tax Reform No. 3 Act received royal assent on 2 December 2026. The 30% minimum tax on discretionary trusts is now law and applies to income years starting on or after 1 July 2028.",
+    "sourceUrl": "https://www.legislation.gov.au/C2026A00112/asmade/text"
+  },
+  {
+    "date": "2026-12-28",
+    "measureId": "new-build-definition",
+    "kind": "material",
+    "summary": "The same Act now defines a new residential dwelling in law, including the 24-month test, so the new build definition is law from 1 January 2027.",
+    "sourceUrl": "https://www.legislation.gov.au/C2026A00112/asmade/text"
   }
 ]
