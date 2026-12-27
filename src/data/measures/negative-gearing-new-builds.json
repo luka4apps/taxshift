@@ -47,6 +47,12 @@
       "stage": "royal-assent",
       "note": "Amending Act No. 71 of 2026: grandfathering kept on a spouse's or co-owner's death and on relationship breakdown",
       "sourceUrl": "https://www.legislation.gov.au/C2026A00071/asmade/text"
+    },
+    {
+      "date": "2026-12-02",
+      "stage": "royal-assent",
+      "note": "Treasury Laws Amendment (Tax Reform No. 3) Act 2026, Schedule 5: new residential dwelling defined in law",
+      "sourceUrl": "https://www.legislation.gov.au/C2026A00112/asmade/text"
     }
   ],
   "bigStat": {
@@ -67,7 +73,7 @@
   ],
   "exemptions": [
     "Property you contracted to buy before 7:30pm AEST 12 May 2026, until sold. The contract date counts, not settlement.",
-    "New residential dwellings. The exact definition is still pending (see caveats).",
+    "New residential dwellings. The Tax Reform No. 3 Act defines them; see the new build page.",
     "Widely held unit trusts and complying super funds, including SMSFs.",
     "Commercial property, shares and other assets.",
     "From 2027-28, a surviving spouse or co-owner, or a former partner after relationship breakdown, keeps the grandfathered status."
@@ -134,6 +140,13 @@
     }
   ],
   "sources": [
+    {
+      "url": "https://www.legislation.gov.au/C2026A00112/asmade/text",
+      "title": "Treasury Laws Amendment (Tax Reform No. 3) Act 2026 (Act No. 112, 2026)",
+      "publisher": "Federal Register of Legislation",
+      "tier": 1,
+      "accessed": "2026-12-28"
+    },
     {
       "url": "https://budget.gov.au/content/factsheets/download/tax-explainers-negative-gearing-capital-gains-tax.pdf",
       "title": "Tax explainer: negative gearing and capital gains tax",
@@ -227,8 +240,8 @@
     }
   ],
   "caveats": [
-    "What counts as a new build is not settled in law. The Act leaves it to a ministerial instrument, and none was found as at 20 November 2026. The Tax Reform No. 3 Bill would set a 24-month test; it passed the House on 29 October 2026 and is before the Senate.",
+    "The Tax Reform No. 3 Act, which received royal assent on 2 December 2026, now defines a new residential dwelling in law, including a 24-month test. Earlier wording and the May Budget explainer differ in places, so rely on the Act.",
     "There is no official guidance yet on inheritance by someone other than a spouse or co-owner, or on refinancing and renovating a grandfathered property."
   ],
-  "lastVerified": "2026-11-21"
+  "lastVerified": "2026-12-28"
 }
