@@ -88,10 +88,18 @@
       "publisher": "Budget 2026-27, Australian Government",
       "tier": 1,
       "accessed": "2026-11-20"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2026A00112/asmade/text",
+      "title": "Treasury Laws Amendment (Tax Reform No. 3) Act 2026",
+      "publisher": "Federal Register of Legislation",
+      "tier": 1,
+      "accessed": "2027-01-03"
     }
   ],
   "caveats": [
-    "The May Budget explainer described a 12-month window and excluded one-for-one knock-down rebuilds. The bill uses 24 months and treats some demolitions differently, so check the final law once passed."
+    "The May Budget explainer described a 12-month window and excluded one-for-one knock-down rebuilds. The bill uses 24 months and treats some demolitions differently, so check the final law once passed.",
+    "On 3 January 2027 the Federal Register listed the Treasury Laws Amendment (Tax Reform No. 3) Act 2026 (No. 112), dated 2 December 2026, with Schedule 5 titled “Negative gearing”. Its text was not read, so whether the four-test definition passed as introduced is unconfirmed and this page still shows the bill version."
   ],
-  "lastVerified": "2026-11-26"
+  "lastVerified": "2027-01-03"
 }
